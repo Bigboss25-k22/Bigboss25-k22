@@ -152,18 +152,6 @@ const nam = {
 
 </div>
 
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-[![Nam's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Bigboss25-k22&theme=tokyo-night&hide_border=true)](https://github.com/Bigboss25-k22)
-
-</div>
-
----
-
 ## 💼 Professional Experience
 
 - 🎓 **Software Engineering Student** at University of Science, VNU-HCM (Oct 2022 - Present)
