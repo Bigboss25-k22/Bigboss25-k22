@@ -154,16 +154,6 @@ const nam = {
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-  
-![](https://github-profile-trophy.vercel.app/?username=Bigboss25-k22&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4)
-
-</div>
-
----
-
 ## 📈 Contribution Graph
 
 <div align="center">
@@ -177,7 +167,6 @@ const nam = {
 ## 💼 Professional Experience
 
 - 🎓 **Software Engineering Student** at University of Science, VNU-HCM (Oct 2022 - Present)
-- 💻 **GPA:** 3.72/4.0
 - 🏆 Strong foundation in backend and frontend technologies
 - 🚀 Passionate about building scalable web applications
 
