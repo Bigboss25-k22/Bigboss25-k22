@@ -1,45 +1,53 @@
 <div align="center">
   
-# 👋 Hi, I'm Bùi Tấn Thành Nam
+# 👋 Hello, I'm Nam Bui
 
-### 🚀 Backend Developer | Software Engineering Student
+### Backend Software Engineer | Microservices Architect
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nambui250403@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nam-bui-tan-thanh-900265341/)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/Bùi-Nam)
+[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bigboss25-k22)
 [![Phone](https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+84327357359)
 
 </div>
 
 ---
 
-## 💫 About Me
+## About Me
 
 ```typescript
-const nam = {
-    location: "Ho Chi Minh City, Vietnam 🇻🇳",
-    education: "University of Science, VNU-HCM",
+const developer = {
+  name: "Nam Bui (Bùi Tấn Thành Nam)",
+  location: "Ho Chi Minh City, Vietnam 🇻🇳",
+  education: {
+    institution: "University of Science, VNU-HCM",
     major: "Software Engineering",
     gpa: "3.72/4.0",
-    currentRole: "Backend Developer",
-    currentFocus: ["Backend Development", "System Architecture", "Microservices"],
-    futureGoal: "Transitioning to Full-stack Development",
-    lookingFor: "Internship or Entry-level Backend/Full-stack Developer position",
-    funFact: "I enjoy designing system architectures and optimizing backend performance 🎯"
+    period: "Oct 2022 - Present"
+  },
+  specialization: [
+    "Backend Development",
+    "Distributed Systems Architecture", 
+    "Microservices Design"
+  ],
+  currentlyBuilding: "Scalable backend systems with Node.js and NestJS",
+  openTo: "Backend Developer positions (Internship/Entry-level)",
+  passion: "Architecting high-performance distributed systems 🎯"
 };
 ```
 
-🔭 **Currently working on:** Backend systems with Node.js and NestJS, focusing on scalable microservices architecture
+**Current Focus:** Building production-grade backend systems using Node.js and NestJS with emphasis on scalable microservices architecture and distributed system design
 
-👯 **Looking to collaborate on:** Backend projects related to APIs, real-time systems, or distributed architectures
+**Open to Collaboration:** Backend engineering projects involving RESTful/GraphQL APIs, real-time communication systems, event-driven architectures, and distributed computing
 
-🌱 **Currently learning:** Microservices, Kubernetes, Message Queues (Kafka), and System Design for scalable applications
+**Continuous Learning:** Advanced microservices patterns, Kubernetes orchestration, message broker systems (Apache Kafka, RabbitMQ), distributed system design, and performance optimization techniques
 
-💬 **Ask me about:** Node.js, NestJS, REST APIs, WebSocket scaling, Docker, and Backend Architecture
+**Technical Expertise:** Node.js ecosystem, NestJS framework, RESTful API design, WebSocket implementation, containerization with Docker, backend architecture patterns, and database optimization
+**Ask me about:** Node.js, NestJS, REST APIs, WebSocket scaling, Docker, and Backend Architecture
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -98,69 +106,81 @@ const nam = {
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🤖 [AI-Powered Email Management System](https://github.com/Bigboss25-k22/AI-Email-Management)
+### [AI-Powered Email Management System](https://github.com/Bigboss25-k22/AI-Email-Management)
 **Tech Stack:** NestJS, PostgreSQL, Redis, BullMQ, Google Gemini API
 
-- 🏗️ Designed system using **Clean Architecture (Hexagonal)** with NestJS and TypeScript
-- 🔍 Implemented **semantic search** using PostgreSQL + pgvector (768-dimension embeddings)
-- 🤖 Integrated **Google Gemini API** for AI-based email summarization and urgency scoring
-- ⚡ Built background job processing with **BullMQ and Redis** (batch processing, retry strategy)
-- 🔐 Developed secure authentication using **JWT** with AES-256 encrypted OAuth tokens
-- 📧 Integrated **Gmail API** with OAuth2 for email synchronization and management
+- Designed system using **Clean Architecture (Hexagonal)** with NestJS and TypeScript
+- Implemented **semantic search** using PostgreSQL + pgvector (768-dimension embeddings)
+- Integrated **Google Gemini API** for AI-based email summarization and urgency scoring
+- Built background job processing with **BullMQ and Redis** (batch processing, retry strategy)
+- Developed secure authentication using **JWT** with AES-256 encrypted OAuth tokens
+- Integrated **Gmail API** with OAuth2 for email synchronization and management
 
-### 🎬 [AI Short Video Creator](https://github.com/Bigboss25-k22/AI-Short-Video-Creator)
+### [AI Short Video Creator](https://github.com/Bigboss25-k22/AI-Short-Video-Creator)
 **Tech Stack:** FastAPI, PostgreSQL, Python, Google Cloud TTS, Stable Diffusion
 
-- 🎨 Implemented **AI-powered script generation** using DeepSeek AI (OpenRouter)
-- �️ Integrated **Replicate's Stable Diffusion (SDXL)** for high-quality imagme generation
-- 🗣️ Developed **text-to-speech** functionality using Google Cloud TTS
-- � Implemented **FFmpeg** for video processing and final assembly
-- 🔒 Created secure authentication with **JWT tokens and Google OAuth2**
-- � Comprehensive API documentation using **Swagger/OpenAPI**
+- Implemented **AI-powered script generation** using DeepSeek AI (OpenRouter)
+- Integrated **Replicate's Stable Diffusion (SDXL)** for high-quality imagme generation
+- Developed **text-to-speech** functionality using Google Cloud TTS
+- Implemented **FFmpeg** for video processing and final assembly
+- Created secure authentication with **JWT tokens and Google OAuth2**
+- Comprehensive API documentation using **Swagger/OpenAPI**
 
-### 📝 [Quiz App](https://github.com/Bigboss25-k22/QUIZ-APP)
+### [Quiz App](https://github.com/Bigboss25-k22/QUIZ-APP)
 **Tech Stack:** Spring Boot, ReactJS, PostgreSQL (NEON)
 
-- � Developed **JWT-based authentication** with refresh token support
-- 👥 Implemented **role-based authorization** (Admin/User)
-- 🎯 Built interactive quiz-taking functionality with timer and random questions
-- � Developed statistics module for performance analytics
-- ⚡ Optimized database performance using **composite indexes** and **Prisma ORM**
+- Developed **JWT-based authentication** with refresh token support
+- Implemented **role-based authorization** (Admin/User)
+- Built interactive quiz-taking functionality with timer and random questions
+- Developed statistics module for performance analytics
+- Optimized database performance using **composite indexes** and **Prisma ORM**
 
-### �‍🏫 [Online Tutor Booking Platform](https://github.com/Bigboss25-k22/TutorProSite-k22)
+### [Online Tutor Booking Platform](https://github.com/Bigboss25-k22/TutorProSite-k22)
 **Tech Stack:** ReactJS, NodeJS, ExpressJS, MongoDB
 
-- � Developed platform for browsing and filtering tutor profiles
-- � Integrated **VietQR** for secure online payments
-- �  Added real-time chatbox for parent-admin communication
-- ☁️ Utilized **Google Cloud Platform** for image storage
-- 🛠️ Built comprehensive admin dashboard
+- Developed platform for browsing and filtering tutor profiles
+- Integrated **VietQR** for secure online payments
+- Added real-time chatbox for parent-admin communication
+- Utilized **Google Cloud Platform** for image storage
+- Built comprehensive admin dashboard
 
 ---
 
-## � GitHub Stats
+## GitHub Stats
 
 <div align="center">
   
-![](https://github-readme-stats.vercel.app/api?username=Bigboss25-k22&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false)
+![](https://github-readme-stats.vercel.app/api?username=Bigboss25-k22&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&cache_seconds=1800)
 
-![](https://nirzak-streak-stats.vercel.app/?user=Bigboss25-k22&theme=tokyonight&hide_border=true)
+![](https://nirzak-streak-stats.vercel.app/?user=Bigboss25-k22&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Bigboss25-k22&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Bigboss25-k22&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact&cache_seconds=1800)
+
+</div>
+---
+
+## Contribution Graph
+
+<div align="center">
+
+[![Nam's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Bigboss25-k22&theme=tokyo-night&hide_border=true)](https://github.com/Bigboss25-k22)
 
 </div>
 
-## 💼 Professional Experience
+---
 
-- 🎓 **Software Engineering Student** at University of Science, VNU-HCM (Oct 2022 - Present)
-- 🏆 Strong foundation in backend and frontend technologies
-- 🚀 Passionate about building scalable web applications
+## Professional Experience
+
+- **Software Engineering Student** at University of Science, VNU-HCM (Oct 2022 - Present)
+- **GPA:** 3.72/4.0
+- Strong foundation in backend and frontend technologies
+- Passionate about building scalable web applications
 
 ---
 
-## 🎯 Soft Skills
+## Soft Skills
 
 ✅ Independent work  
 ✅ Eager to learn and willing to take tasks  
@@ -172,7 +192,7 @@ const nam = {
 
 <div align="center">
 
-### 📫 Let's Connect!
+### Let's Connect!
 
 I'm always open to interesting conversations and collaboration opportunities!
 
