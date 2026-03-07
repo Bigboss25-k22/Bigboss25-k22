@@ -23,16 +23,16 @@ const developer = {
     institution: "University of Science, VNU-HCM",
     major: "Software Engineering",
     gpa: "3.72/4.0",
-    period: "Oct 2022 - Present"
+    period: "Oct 2022 - Present",
   },
   specialization: [
     "Backend Development",
-    "Distributed Systems Architecture", 
-    "Microservices Design"
+    "Distributed Systems Architecture",
+    "Microservices Design",
   ],
   currentlyBuilding: "Scalable backend systems with Node.js and NestJS",
   openTo: "Backend Developer positions (Internship/Entry-level)",
-  passion: "Architecting high-performance distributed systems 🎯"
+  passion: "Architecting high-performance distributed systems 🎯",
 };
 ```
 
@@ -50,6 +50,7 @@ const developer = {
 ## Tech Stack
 
 ### Languages
+
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -60,6 +61,7 @@ const developer = {
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Backend & Frameworks
+
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
@@ -67,6 +69,7 @@ const developer = {
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
 
 ### Frontend
+
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
 ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)
@@ -75,6 +78,7 @@ const developer = {
 ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 
 ### Databases
+
 ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
@@ -83,6 +87,7 @@ const developer = {
 ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white)
 
 ### DevOps & Tools
+
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
@@ -91,12 +96,14 @@ const developer = {
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ### Cloud & Hosting
+
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
 
 ### Other Tools
+
 ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
 ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
@@ -109,6 +116,7 @@ const developer = {
 ## Featured Projects
 
 ### [AI-Powered Email Management System](https://github.com/Bigboss25-k22/AI-Email-Management)
+
 **Tech Stack:** NestJS, PostgreSQL, Redis, BullMQ, Google Gemini API
 
 - Designed system using **Clean Architecture (Hexagonal)** with NestJS and TypeScript
@@ -119,6 +127,7 @@ const developer = {
 - Integrated **Gmail API** with OAuth2 for email synchronization and management
 
 ### [AI Short Video Creator](https://github.com/Bigboss25-k22/AI-Short-Video-Creator)
+
 **Tech Stack:** FastAPI, PostgreSQL, Python, Google Cloud TTS, Stable Diffusion
 
 - Implemented **AI-powered script generation** using DeepSeek AI (OpenRouter)
@@ -129,6 +138,7 @@ const developer = {
 - Comprehensive API documentation using **Swagger/OpenAPI**
 
 ### [Quiz App](https://github.com/Bigboss25-k22/QUIZ-APP)
+
 **Tech Stack:** Spring Boot, ReactJS, PostgreSQL (NEON)
 
 - Developed **JWT-based authentication** with refresh token support
@@ -138,6 +148,7 @@ const developer = {
 - Optimized database performance using **composite indexes** and **Prisma ORM**
 
 ### [Online Tutor Booking Platform](https://github.com/Bigboss25-k22/TutorProSite-k22)
+
 **Tech Stack:** ReactJS, NodeJS, ExpressJS, MongoDB
 
 - Developed platform for browsing and filtering tutor profiles
@@ -152,13 +163,14 @@ const developer = {
 
 <div align="center">
   
-![](https://github-readme-stats.vercel.app/api?username=Bigboss25-k22&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&cache_seconds=1800)
+![](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Bigboss25-k22&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&cache_seconds=1800)
 
 ![](https://nirzak-streak-stats.vercel.app/?user=Bigboss25-k22&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Bigboss25-k22&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact&cache_seconds=1800)
+![](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Bigboss25-k22&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact&cache_seconds=1800)
 
 </div>
+
 ---
 
 ## Contribution Graph
@@ -186,7 +198,7 @@ const developer = {
 ✅ Eager to learn and willing to take tasks  
 ✅ Good teamwork and interpersonal skills  
 ✅ Problem-solving mindset  
-✅ Strong communication abilities  
+✅ Strong communication abilities
 
 ---
 
