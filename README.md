@@ -32,7 +32,7 @@ const developer = {
   ],
   currentlyBuilding: "Scalable backend systems with Node.js and NestJS",
   openTo: "Backend Developer positions (Internship/Entry-level)",
-  passion: "Architecting high-performance distributed systems 🎯",
+  passion: "Architecting high-performance distributed systems",
 };
 ```
 
