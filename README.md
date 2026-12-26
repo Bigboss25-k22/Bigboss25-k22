@@ -116,12 +116,25 @@ const developer = {
 ## GitHub Stats
 
 <div align="center">
-  
-![](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Bigboss25-k22&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&cache_seconds=1800)
 
-![](https://nirzak-streak-stats.vercel.app/?user=Bigboss25-k22&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
+  <img
+    height="180em"
+    src="https://github-readme-stats.vercel.app/api?username=Bigboss25-k22&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="GitHub Stats"
+  />
 
-![](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Bigboss25-k22&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact&cache_seconds=1800)
+  <img
+    height="180em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bigboss25-k22&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    alt="Top Languages"
+  />
+
+  <br/><br/>
+
+  <img
+    src="https://streak-stats.demolab.com?user=Bigboss25-k22&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
 
 </div>
 
@@ -131,7 +144,13 @@ const developer = {
 
 <div align="center">
 
-[![Nam's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Bigboss25-k22&theme=tokyo-night&hide_border=true)](https://github.com/Bigboss25-k22)
+  <a href="https://github.com/Bigboss25-k22">
+    <img
+      width="100%"
+      src="https://github-readme-activity-graph.vercel.app/graph?username=Bigboss25-k22&theme=tokyo-night&hide_border=true&area=true"
+      alt="GitHub Activity Graph"
+    />
+  </a>
 
 </div>
 
