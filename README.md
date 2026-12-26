@@ -116,21 +116,6 @@ const developer = {
 ## GitHub Stats
 
 <div align="center">
-
-  <img
-    height="180em"
-    src="https://github-readme-stats.vercel.app/api?username=Bigboss25-k22&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-    alt="GitHub Stats"
-  />
-
-  <img
-    height="180em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bigboss25-k22&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    alt="Top Languages"
-  />
-
-  <br/><br/>
-
   <img
     src="https://streak-stats.demolab.com?user=Bigboss25-k22&theme=tokyonight&hide_border=true"
     alt="GitHub Streak"
@@ -140,21 +125,6 @@ const developer = {
 
 ---
 
-## Contribution Graph
-
-<div align="center">
-
-  <a href="https://github.com/Bigboss25-k22">
-    <img
-      width="100%"
-      src="https://github-readme-activity-graph.vercel.app/graph?username=Bigboss25-k22&theme=tokyo-night&hide_border=true&area=true"
-      alt="GitHub Activity Graph"
-    />
-  </a>
-
-</div>
-
----
 
 ## Soft Skills
 
