@@ -137,15 +137,6 @@ const developer = {
 
 ---
 
-## Professional Experience
-
-- **Software Engineering Student** at University of Science, VNU-HCM (Oct 2022 - Present)
-- **GPA:** 3.72/4.0
-- Strong foundation in backend and frontend technologies
-- Passionate about building scalable web applications
-
----
-
 ## Soft Skills
 
 ✅ Independent work  
