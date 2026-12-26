@@ -111,53 +111,7 @@ const developer = {
 ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
 
----
-
-## Featured Projects
-
-### [AI-Powered Email Management System](https://github.com/Bigboss25-k22/AI-Email-Management)
-
-**Tech Stack:** NestJS, PostgreSQL, Redis, BullMQ, Google Gemini API
-
-- Designed system using **Clean Architecture (Hexagonal)** with NestJS and TypeScript
-- Implemented **semantic search** using PostgreSQL + pgvector (768-dimension embeddings)
-- Integrated **Google Gemini API** for AI-based email summarization and urgency scoring
-- Built background job processing with **BullMQ and Redis** (batch processing, retry strategy)
-- Developed secure authentication using **JWT** with AES-256 encrypted OAuth tokens
-- Integrated **Gmail API** with OAuth2 for email synchronization and management
-
-### [AI Short Video Creator](https://github.com/Bigboss25-k22/AI-Short-Video-Creator)
-
-**Tech Stack:** FastAPI, PostgreSQL, Python, Google Cloud TTS, Stable Diffusion
-
-- Implemented **AI-powered script generation** using DeepSeek AI (OpenRouter)
-- Integrated **Replicate's Stable Diffusion (SDXL)** for high-quality imagme generation
-- Developed **text-to-speech** functionality using Google Cloud TTS
-- Implemented **FFmpeg** for video processing and final assembly
-- Created secure authentication with **JWT tokens and Google OAuth2**
-- Comprehensive API documentation using **Swagger/OpenAPI**
-
-### [Quiz App](https://github.com/Bigboss25-k22/QUIZ-APP)
-
-**Tech Stack:** Spring Boot, ReactJS, PostgreSQL (NEON)
-
-- Developed **JWT-based authentication** with refresh token support
-- Implemented **role-based authorization** (Admin/User)
-- Built interactive quiz-taking functionality with timer and random questions
-- Developed statistics module for performance analytics
-- Optimized database performance using **composite indexes** and **Prisma ORM**
-
-### [Online Tutor Booking Platform](https://github.com/Bigboss25-k22/TutorProSite-k22)
-
-**Tech Stack:** ReactJS, NodeJS, ExpressJS, MongoDB
-
-- Developed platform for browsing and filtering tutor profiles
-- Integrated **VietQR** for secure online payments
-- Added real-time chatbox for parent-admin communication
-- Utilized **Google Cloud Platform** for image storage
-- Built comprehensive admin dashboard
-
----
+--
 
 ## GitHub Stats
 
